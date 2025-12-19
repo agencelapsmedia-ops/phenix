@@ -1,0 +1,189 @@
+{
+  "home": {
+    "hero": {
+      "title": "Bienvenue sur Phoenix",
+      "subtitle": "Accédez à vos modules et actions clés."
+    },
+    "cta": {
+      "primary": "Créer une soumission",
+      "clientPrimary": "Voir mes projets"
+    },
+    "modules": {
+      "title": "Modules",
+      "catalog": { "title": "Catalogue produits", "desc": "Recherchez et consultez les fiches." },
+      "quotes": { "title": "Soumissions & factures", "desc": "Créez, verrouillez, envoyez les PDF." },
+      "projects": { "title": "Projets / contrats", "desc": "Suivez l’avancement et les docs." },
+      "documents": { "title": "Documents", "desc": "Accédez aux PDF liés." },
+      "payments": { "title": "Paiements", "desc": "Suivez et payez en ligne." },
+      "pricing": { "title": "Prix & marges", "desc": "Consultez les grilles et marges." },
+      "crm": { "title": "CRM", "desc": "Contacts, comptes et historique." },
+      "admin": { "title": "Administration", "desc": "Utilisateurs, rôles, paramètres." }
+    },
+    "banners": {
+      "maintenance": "Maintenance planifiée. Certaines fonctions peuvent être limitées.",
+      "onboarding": "Découvrez comment créer votre première soumission."
+    },
+    "states": {
+      "emptyModules": "Aucun module disponible.",
+      "emptyNotifications": "Aucune notification.",
+      "loading": "Chargement...",
+      "errorNetwork": "Connexion perdue. Réessayez.",
+      "retry": "Réessayer"
+    },
+    "language": {
+      "switchLabel": "Langue"
+    },
+    "notifications": {
+      "title": "Notifications"
+    }
+  },
+  "shop": {
+    "catalog": {
+      "title": "Boutique",
+      "searchPlaceholder": "Rechercher un produit...",
+      "filterCategory": "Catégorie",
+      "filterStock": "Stock",
+      "filterFeatured": "Vedette"
+    },
+    "card": {
+      "view": "Voir le produit",
+      "add": "Ajouter à la transaction",
+      "active": "Actif",
+      "visible": "Visible",
+      "inStock": "En stock",
+      "leadTime": "Délai",
+      "priceRole": "Prix"
+    },
+    "product": {
+      "specs": "Spécifications",
+      "docs": "Documents",
+      "datasheet": "Fiche technique",
+      "selectVariant": "Sélectionnez une variante",
+      "sku": "SKU",
+      "price": "Prix",
+      "stock": "Stock"
+    },
+    "cart": {
+      "title": "Transaction en cours",
+      "empty": "Aucun article dans la transaction.",
+      "subtotal": "Sous-total",
+      "taxes": "Taxes",
+      "total": "Total",
+      "margin": "Marge",
+      "checkout": "Réviser la transaction",
+      "remove": "Retirer",
+      "qty": "Qté"
+    },
+    "client": {
+      "select": "Sélectionner un client",
+      "create": "Créer un client",
+      "name": "Nom / Entreprise",
+      "email": "Courriel",
+      "phone": "Téléphone",
+      "submit": "Enregistrer le client"
+    },
+    "review": {
+      "title": "Révision de la transaction",
+      "notes": "Notes (optionnel)",
+      "generatePdf": "Générer le PDF",
+      "send": "Envoyer",
+      "convertInvoice": "Convertir en facture",
+      "convertPurchase": "Convertir en achat"
+    },
+    "inventoryOrder": {
+      "toggle": "Commande inventaire interne",
+      "noClientNeeded": "Pas de client requis"
+    },
+    "status": {
+      "draft": "Brouillon",
+      "quote": "Soumission",
+      "invoice": "Facture",
+      "purchase": "Achat"
+    },
+    "errors": {
+      "variantRequired": "Sélectionnez une variante.",
+      "clientRequired": "Sélectionnez ou créez un client.",
+      "duplicateSku": "SKU déjà utilisé."
+    }
+  },
+  "sheetEditor": {
+    "products": {
+      "title": "Éditeur Produits",
+      "columns": {
+        "id": "ID",
+        "type": "Type",
+        "active": "Actif",
+        "visible": "Visible boutique",
+        "featured": "Vedette",
+        "category": "Catégorie",
+        "sku": "SKU (parent)",
+        "nameShort": "Nom court",
+        "nameFull": "Nom complet",
+        "price": "Prix base",
+        "cost": "Coût base",
+        "stock": "Stock",
+        "lead": "Délai (jours)",
+        "image": "Image principale",
+        "pdf": "Fiche technique PDF",
+        "slug": "Slug",
+        "metaTitle": "Titre Meta",
+        "metaDescription": "Description Meta"
+      },
+      "actions": {
+        "bulkCategory": "Assigner une catégorie",
+        "bulkVisible": "Visible ON/OFF",
+        "bulkActive": "Actif ON/OFF",
+        "bulkFeatured": "Vedette ON/OFF",
+        "bulkLead": "Modifier délai",
+        "bulkPricing": "Modifier prix/coût"
+      }
+    },
+    "variants": {
+      "title": "Éditeur Variantes",
+      "columns": {
+        "id": "ID variante",
+        "productId": "ID produit",
+        "sku": "SKU variante",
+        "name": "Nom variante",
+        "active": "Actif",
+        "visible": "Visible boutique",
+        "attributes": "Attributs",
+        "price": "Prix",
+        "cost": "Coût",
+        "stock": "Stock",
+        "lead": "Délai (jours)",
+        "image": "Image variante",
+        "pdf": "PDF variante"
+      }
+    }
+  },
+  "auth": {
+    "subtitle": "Portail sécurisé de gestion",
+    "welcomeBack": "Bon retour",
+    "instructions": "Entrez vos informations pour vous connecter.",
+    "emailLabel": "ADRESSE COURRIEL",
+    "passwordLabel": "MOT DE PASSE",
+    "emailPlaceholder": "vous@example.com",
+    "passwordPlaceholder": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "loginCta": "Se connecter →",
+    "or": "Ou se connecter avec",
+    "loginWithGoogle": "Continuer avec Google",
+    "forgotTitle": "Mot de passe oublié",
+    "forgotSubtitle": "Nous enverrons un lien si le compte existe.",
+    "sendLink": "Envoyer le lien",
+    "forgotSent": "Un lien a été envoyé si le compte existe.",
+    "errors": {
+      "api": "Une erreur est survenue. Vérifiez vos identifiants."
+    },
+    "googleMissing": "Connexion Google désactivée : ajoutez vos Google Client IDs dans le .env.",
+    "signupTitle": "Créer un compte",
+    "signupInstructions": "Renseignez vos informations pour démarrer.",
+    "nameLabel": "NOM",
+    "namePlaceholder": "Votre nom",
+    "signupCta": "Créer le compte",
+    "haveAccount": "Déjà un compte ? Se connecter",
+    "noAccount": "Pas de compte ? Créez-en un"
+  }
+}
+

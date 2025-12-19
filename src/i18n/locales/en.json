@@ -1,0 +1,189 @@
+{
+  "home": {
+    "hero": {
+      "title": "Welcome to Phoenix",
+      "subtitle": "Access your key modules and actions."
+    },
+    "cta": {
+      "primary": "Create a quote",
+      "clientPrimary": "View my projects"
+    },
+    "modules": {
+      "title": "Modules",
+      "catalog": { "title": "Product catalog", "desc": "Browse and view product sheets." },
+      "quotes": { "title": "Quotes & invoices", "desc": "Create, lock, and send PDFs." },
+      "projects": { "title": "Projects / contracts", "desc": "Track progress and documents." },
+      "documents": { "title": "Documents", "desc": "Access linked PDFs." },
+      "payments": { "title": "Payments", "desc": "Track and pay online." },
+      "pricing": { "title": "Pricing & margins", "desc": "See price grids and margins." },
+      "crm": { "title": "CRM", "desc": "Contacts, accounts, and history." },
+      "admin": { "title": "Administration", "desc": "Users, roles, settings." }
+    },
+    "banners": {
+      "maintenance": "Scheduled maintenance. Some features may be limited.",
+      "onboarding": "Learn how to create your first quote."
+    },
+    "states": {
+      "emptyModules": "No modules available.",
+      "emptyNotifications": "No notifications.",
+      "loading": "Loading...",
+      "errorNetwork": "Connection lost. Try again.",
+      "retry": "Retry"
+    },
+    "language": {
+      "switchLabel": "Language"
+    },
+    "notifications": {
+      "title": "Notifications"
+    }
+  },
+  "shop": {
+    "catalog": {
+      "title": "Shop",
+      "searchPlaceholder": "Search a product...",
+      "filterCategory": "Category",
+      "filterStock": "Stock",
+      "filterFeatured": "Featured"
+    },
+    "card": {
+      "view": "View product",
+      "add": "Add to transaction",
+      "active": "Active",
+      "visible": "Visible",
+      "inStock": "In stock",
+      "leadTime": "Lead time",
+      "priceRole": "Price"
+    },
+    "product": {
+      "specs": "Specifications",
+      "docs": "Documents",
+      "datasheet": "Datasheet",
+      "selectVariant": "Select a variant",
+      "sku": "SKU",
+      "price": "Price",
+      "stock": "Stock"
+    },
+    "cart": {
+      "title": "Active transaction",
+      "empty": "No items in the transaction.",
+      "subtotal": "Subtotal",
+      "taxes": "Taxes",
+      "total": "Total",
+      "margin": "Margin",
+      "checkout": "Review transaction",
+      "remove": "Remove",
+      "qty": "Qty"
+    },
+    "client": {
+      "select": "Select a client",
+      "create": "Create a client",
+      "name": "Name / Company",
+      "email": "Email",
+      "phone": "Phone",
+      "submit": "Save client"
+    },
+    "review": {
+      "title": "Transaction review",
+      "notes": "Notes (optional)",
+      "generatePdf": "Generate PDF",
+      "send": "Send",
+      "convertInvoice": "Convert to invoice",
+      "convertPurchase": "Convert to purchase"
+    },
+    "inventoryOrder": {
+      "toggle": "Internal inventory order",
+      "noClientNeeded": "No client required"
+    },
+    "status": {
+      "draft": "Draft",
+      "quote": "Quote",
+      "invoice": "Invoice",
+      "purchase": "Purchase"
+    },
+    "errors": {
+      "variantRequired": "Select a variant.",
+      "clientRequired": "Select or create a client.",
+      "duplicateSku": "SKU already used."
+    }
+  },
+  "sheetEditor": {
+    "products": {
+      "title": "Products Editor",
+      "columns": {
+        "id": "ID",
+        "type": "Type",
+        "active": "Active",
+        "visible": "Visible in shop",
+        "featured": "Featured",
+        "category": "Category",
+        "sku": "SKU (parent)",
+        "nameShort": "Short name",
+        "nameFull": "Full name",
+        "price": "Base price",
+        "cost": "Base cost",
+        "stock": "Stock",
+        "lead": "Lead time (days)",
+        "image": "Main image",
+        "pdf": "Datasheet PDF",
+        "slug": "Slug",
+        "metaTitle": "Meta title",
+        "metaDescription": "Meta description"
+      },
+      "actions": {
+        "bulkCategory": "Assign category",
+        "bulkVisible": "Visible ON/OFF",
+        "bulkActive": "Active ON/OFF",
+        "bulkFeatured": "Featured ON/OFF",
+        "bulkLead": "Change lead time",
+        "bulkPricing": "Change price/cost"
+      }
+    },
+    "variants": {
+      "title": "Variants Editor",
+      "columns": {
+        "id": "Variant ID",
+        "productId": "Product ID",
+        "sku": "Variant SKU",
+        "name": "Variant name",
+        "active": "Active",
+        "visible": "Visible in shop",
+        "attributes": "Attributes",
+        "price": "Price",
+        "cost": "Cost",
+        "stock": "Stock",
+        "lead": "Lead time (days)",
+        "image": "Variant image",
+        "pdf": "Variant PDF"
+      }
+    }
+  },
+  "auth": {
+    "subtitle": "Secure management portal",
+    "welcomeBack": "Welcome back",
+    "instructions": "Enter your information to sign in.",
+    "emailLabel": "EMAIL ADDRESS",
+    "passwordLabel": "PASSWORD",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "Password",
+    "forgotPassword": "Forgot password?",
+    "loginCta": "Sign in →",
+    "or": "Or continue with",
+    "loginWithGoogle": "Continue with Google",
+    "forgotTitle": "Forgot password",
+    "forgotSubtitle": "We will send a link if the account exists.",
+    "sendLink": "Send link",
+    "forgotSent": "A link has been sent if the account exists.",
+    "errors": {
+      "api": "An error occurred. Check your credentials."
+    },
+    "googleMissing": "Google Sign-In disabled: add your Google Client IDs in .env.",
+    "signupTitle": "Create account",
+    "signupInstructions": "Enter your info to get started.",
+    "nameLabel": "NAME",
+    "namePlaceholder": "Your name",
+    "signupCta": "Create account",
+    "haveAccount": "Already have an account? Sign in",
+    "noAccount": "No account? Create one"
+  }
+}
+
